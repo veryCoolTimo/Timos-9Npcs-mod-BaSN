@@ -1,0 +1,9 @@
+{
+  "$type": "ThunderRoad.GameData, ThunderRoad",
+  "id": "Game",
+  "version": 1,
+  "android": {
+    "maxWaveAlive": 9,
+    "maxRoomNpc": 9
+  }
+}
