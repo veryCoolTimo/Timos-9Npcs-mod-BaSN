@@ -1,7 +1,7 @@
 {
     "Name": "9npcs",
-    "Description": "this will add 9 npcs to your game, wow",
-    "Author": "Palpatine",
-    "ModVersion": "1.1",
-    "GameVersion": "1.1.0.0"
+    "Description": "Increases max NPCs in waves to 9",
+    "Author": "Timo",
+    "ModVersion": "1.0",
+    "GameVersion": "1.1.1.251107002"
 }
